@@ -1,6 +1,6 @@
 # End-to-End Customer Churn & Retention Analysis (Excel, Python & Power BI)
 
-![Power BI Dashboard Preview](powerbi_dashboard.png)
+![Power BI Dashboard Preview](Powerbi_Dashboard.png)
 
 ## 📌 Project Overview
 Customer retention is a critical revenue driver across telecom, digital networking, and subscription-based FinTech services. This end-to-end data analytics project investigates customer churn behavior across **7,043 customer records**, identifying high-risk segments across payment methods, internet/network tiers, contract structures, and customer tenure using **Microsoft Excel**, **Python**, and **Power BI**.
