@@ -1,5 +1,7 @@
 # End-to-End Customer Churn & Retention Analysis (Excel, Python & Power BI)
 
+![Power BI Dashboard Preview](powerbi_dashboard.png)
+
 ## 📌 Project Overview
 Customer retention is a critical revenue driver across telecom, digital networking, and subscription-based FinTech services. This end-to-end data analytics project investigates customer churn behavior across **7,043 customer records**, identifying high-risk segments across payment methods, internet/network tiers, contract structures, and customer tenure using **Microsoft Excel**, **Python**, and **Power BI**.
 
@@ -41,5 +43,6 @@ Statistical visualizations and correlation matrices were generated in Python to 
 * `Telco-Customer-Churn.xlsx` — Cleaned dataset featuring interactive Excel Pivot Tables and Pivot Charts across Payment Method, Internet Service, and Contract Type.
 * `Telecom_customer_Churn_analysis.ipynb` — Python Jupyter/Colab notebook for data cleaning, EDA, and statistical visualization.
 * `Teleco_Churn_Dashboard.pbix` — Interactive Power BI report file containing custom DAX measures, KPI cards, and slicers.
+* `powerbi_dashboard.png` — High-resolution preview of the Power BI executive dashboard.
 * `churn_analysis_charts.png` — Multi-panel EDA visual comparing churn rates by payment method, network tier, and customer tenure.
 * `Correlation_Heatmap.png` — Correlation matrix heatmap highlighting key numerical drivers of customer churn.
